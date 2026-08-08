@@ -1,0 +1,4 @@
+csms-website/backend/node_modules/
+csms-website/backend/.env
+csms-website/frontend/node_modules/
+csms-website/frontend/dist/
