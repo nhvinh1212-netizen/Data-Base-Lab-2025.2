@@ -24,3 +24,31 @@ Hệ thống quản lý chuỗi cửa hàng tiện lợi
 
 2\. cd frontend \&\& npm run dev
 
+
+
+\# CSMS - コンビニエンスストア管理システム
+
+第13グループ - HUST データベースラボ 2025
+
+
+
+\## 概要
+
+コンビニエンスストアチェーンの管理システム
+
+
+
+\## 使用技術
+
+\- バックエンド: Node.js + Express + MySQL
+
+\- フロントエンド: React + Vite
+
+
+
+\## 実行方法
+
+1\. `cd backend \&\& node server.js`
+
+2\. `cd frontend \&\& npm run dev`
+
